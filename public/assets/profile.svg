@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="avatarGrad" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E1B4B" />
+      <stop offset="0.5" stop-color="#312E81" />
+      <stop offset="1" stop-color="#090A0F" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="50" y1="50" x2="350" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366F1" />
+      <stop offset="1" stop-color="#A855F7" />
+    </linearGradient>
+    <pattern id="gridPattern" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255, 255, 255, 0.05)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Circle with glow -->
+  <rect width="400" height="400" rx="48" fill="url(#avatarGrad)" />
+  <rect width="400" height="400" rx="48" fill="url(#gridPattern)" />
+  <rect x="6" y="6" width="388" height="388" rx="42" stroke="url(#accentGrad)" stroke-width="3" opacity="0.6"/>
+
+  <!-- Developer Silhouette with Monogram -->
+  <!-- Head -->
+  <circle cx="200" cy="140" r="54" fill="#E0E7FF" opacity="0.95" />
+  
+  <!-- Modern spectacles/glasses representing tech focus -->
+  <rect x="165" y="132" width="28" height="18" rx="4" stroke="#4338CA" stroke-width="3" fill="rgba(99, 102, 241, 0.2)" />
+  <rect x="207" y="132" width="28" height="18" rx="4" stroke="#4338CA" stroke-width="3" fill="rgba(99, 102, 241, 0.2)" />
+  <line x1="193" y1="140" x2="207" y2="140" stroke="#4338CA" stroke-width="3" />
+
+  <!-- Body / Hoodie with crisp collar -->
+  <path d="M110 320 C110 245 150 215 200 215 C250 215 290 245 290 320 Z" fill="#6366F1" opacity="0.9" />
+  <path d="M145 320 C145 260 170 235 200 235 C230 235 255 260 255 320 Z" fill="#4338CA" />
+  
+  <!-- Developer Tech Badge overlay -->
+  <g transform="translate(140, 275)">
+    <rect width="120" height="34" rx="17" fill="#0F172A" stroke="url(#accentGrad)" stroke-width="1.5" />
+    <text x="60" y="22" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600" text-anchor="middle">&lt;DEV /&gt;</text>
+  </g>
+
+  <!-- Floating code brackets -->
+  <text x="45" y="100" fill="#818CF8" font-family="'JetBrains Mono', monospace" font-size="28" font-weight="bold" opacity="0.4">{ }</text>
+  <text x="320" y="290" fill="#C084FC" font-family="'JetBrains Mono', monospace" font-size="24" font-weight="bold" opacity="0.4">&lt;/&gt;</text>
+  <text x="315" y="110" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="22" font-weight="bold" opacity="0.4">λ</text>
+  <text x="50" y="270" fill="#34D399" font-family="'JetBrains Mono', monospace" font-size="20" font-weight="bold" opacity="0.4">#</text>
+</svg>
