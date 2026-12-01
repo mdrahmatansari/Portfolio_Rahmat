@@ -1,31 +1,25 @@
-# Portfolio_Rahmat
+# Md Rahmat Ansari — Personal Portfolio
 
-> Official personal portfolio website of **Md Rahmat Ansari** — B.Tech Computer Science & Engineering student, developer, and builder.
+Clean, responsive personal portfolio built with **HTML5**, **CSS3**, **JavaScript**, and **Bootstrap 5**.
 
-## 🚀 Live Projects Included
-- **MealCampus**: [mealcampus.netlify.app](https://mealcampus.netlify.app/) — Hostel Dining Reimagined for Bihar Institutions
-- **SarkariResultWala**: [sarkariresultwala.onrender.com](https://sarkariresultwala.onrender.com/) — Government Jobs & Exam Updates Portal
-- **CricPro**: [cricpro.online](https://cricpro.online/) — Live Sports Matches, Events & 24/7 Channels
-- **MomPDF**: [mompdf.rahmatansari4171.workers.dev](https://mompdf.rahmatansari4171.workers.dev/) — Online PDF Tools & AI Summarizer
-- **NetSpeedPro**: [netspeedpro.rahmatansari4171.workers.dev](https://netspeedpro.rahmatansari4171.workers.dev/) — Real-time Bandwidth Telemetry
-- **ZARQUIN®**: [zarquin.pages.dev](https://zarquin.pages.dev/) — Premium Lifestyle Apparel Concept
-- **Learn Ajmat**: [learnajmat.netlify.app](https://learnajmat.netlify.app/learn-ajmat/index.html) — Foreign Language Learning Portal
+## Structure
 
-## 🛠️ Built With
-- **React 19**
-- **Vite 8**
-- **Tailwind CSS 3**
-- **Lucide Icons**
+- `index.html` — Semantic HTML5 document structured with Bootstrap 5 layout and components
+- `css/style.css` — Custom stylesheet for typography, color palette, spacing, and card polish
+- `js/script.js` — Vanilla JavaScript for project data rendering, category filtering, project detail modal, email copy, and accessible contact form validation
+- `assets/` — Profile photographs, project screenshots, and CV (`resume.pdf`)
 
-## 📦 Getting Started
+## Live Projects Featured
 
-```bash
-# Install dependencies
-npm install
+- **MealCampus** — [mealcampus.netlify.app](https://mealcampus.netlify.app/)
+- **SarkariResultWala** — [sarkariresultwala.onrender.com](https://sarkariresultwala.onrender.com/)
+- **CricPro** — [cricpro.online](https://cricpro.online/)
+- **MomPDF** — [mompdf.rahmatansari4171.workers.dev](https://mompdf.rahmatansari4171.workers.dev/)
+- **NetSpeedPro** — [netspeedpro.rahmatansari4171.workers.dev](https://netspeedpro.rahmatansari4171.workers.dev/)
+- **Apna BEU** — Academic portal for Bihar Engineering University students
+- **ZARQUIN Lifestyle** — [zarquin.pages.dev](https://zarquin.pages.dev/)
+- **Learn Ajmat** — [learnajmat.netlify.app](https://learnajmat.netlify.app/learn-ajmat/index.html)
 
-# Start development server
-npm run dev
+## Running Locally
 
-# Production build
-npm run build
-```
+Open `index.html` directly in any browser, or serve with a static server (e.g., VS Code Live Server or `python -m http.server`).

@@ -1,39 +1,1055 @@
-<!doctype html>
-<html lang="en" class="dark scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
-    <!-- Primary Meta Tags -->
-    <title>Md Rahmat Ansari | B.Tech CSE Student, Developer & Builder</title>
-    <meta name="title" content="Md Rahmat Ansari | B.Tech CSE Student, Developer & Builder" />
-    <meta name="description" content="Official portfolio of Md Rahmat Ansari — Computer Science Engineering student, developer, technology enthusiast and future entrepreneur from Bihar, India. Explore projects, skills, education and development journey." />
-    <meta name="keywords" content="Md Rahmat Ansari, Developer, B.Tech CSE, Bihar Engineering University, Shershah Engineering College, NetSpeedPro, MomPDF, Apna BEU, ZARQUIN Lifestyle, Portfolio, Bihar, Web Developer" />
-    <meta name="author" content="Md Rahmat Ansari" />
-    <meta name="theme-color" content="#090a0f" />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Md Rahmat Ansari — Web Developer &amp; B.Tech CSE Student</title>
+  <meta name="description" content="Portfolio of Md Rahmat Ansari, B.Tech Computer Science & Engineering student and web developer from Bihar, India.">
+  <meta name="author" content="Md Rahmat Ansari">
+  <meta name="theme-color" content="#ffffff">
 
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://rahmatansari.dev/" />
-    <meta property="og:title" content="Md Rahmat Ansari | B.Tech CSE Student, Developer & Builder" />
-    <meta property="og:description" content="Official portfolio of Md Rahmat Ansari — Computer Science Engineering student, developer, technology enthusiast and future entrepreneur from Bihar, India." />
-    <meta property="og:image" content="/og-image.png" />
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Md Rahmat Ansari — Portfolio">
+  <meta property="og:description" content="B.Tech Computer Science & Engineering student and web developer building practical web applications and student tools.">
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://rahmatansari.dev/" />
-    <meta property="twitter:title" content="Md Rahmat Ansari | B.Tech CSE Student, Developer & Builder" />
-    <meta property="twitter:description" content="Official portfolio of Md Rahmat Ansari — Computer Science Engineering student, developer, technology enthusiast and future entrepreneur from Bihar, India." />
-    <meta property="twitter:image" content="/og-image.png" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  </head>
-  <body class="bg-slate-50 text-slate-900 dark:bg-[#090a0f] dark:text-[#f1f5f9] transition-colors duration-300 selection:bg-indigo-500 selection:text-white font-sans antialiased overflow-x-hidden min-h-screen">
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
+  <!-- Navbar -->
+  <header id="siteHeader" class="sticky-top bg-white border-bottom">
+    <nav class="navbar navbar-expand-lg py-2" aria-label="Primary">
+      <div class="container">
+        <a class="navbar-brand fw-semibold d-flex align-items-center gap-2" href="#home">
+          <span class="brand-mark">RA</span>
+          <span>Md Rahmat Ansari</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar"
+          aria-controls="mainNavbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1 my-3 my-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+            <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+              <a class="btn btn-primary btn-sm px-3 py-2" href="assets/resume.pdf" target="_blank" rel="noopener noreferrer">
+                Resume <i class="bi bi-arrow-up-right ms-1" aria-hidden="true"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 order-2 order-lg-1">
+            <span class="eyebrow-badge mb-3">B.Tech CSE Undergraduate &middot; Bihar, India</span>
+            <h1 class="hero-title mb-3">
+              Md Rahmat Ansari
+            </h1>
+            <p class="lead hero-lead mb-4">
+              Computer Science student and web developer building practical tools, student platforms, and clean web applications. Currently studying at Shershah Engineering College, Sasaram (BEU).
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mb-4">
+              <a href="#projects" class="btn btn-primary px-4 py-2">
+                Explore Projects
+              </a>
+              <a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary px-4 py-2">
+                <i class="bi bi-file-earmark-text me-1" aria-hidden="true"></i>View Resume (PDF)
+              </a>
+            </div>
+
+            <div class="d-flex flex-wrap align-items-center gap-4 pt-2 hero-links">
+              <a href="https://github.com/mdrahmatansari" target="_blank" rel="noopener noreferrer" class="text-decoration-none">
+                <i class="bi bi-github me-1" aria-hidden="true"></i>GitHub
+              </a>
+              <a href="https://www.linkedin.com/in/mdrahmat/" target="_blank" rel="noopener noreferrer" class="text-decoration-none">
+                <i class="bi bi-linkedin me-1" aria-hidden="true"></i>LinkedIn
+              </a>
+              <a href="mailto:rahmatansari4171@gmail.com" class="text-decoration-none">
+                <i class="bi bi-envelope me-1" aria-hidden="true"></i>rahmatansari4171@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-5 order-1 order-lg-2 text-center text-lg-end">
+            <figure class="portrait-card d-inline-block text-start mb-0">
+              <img
+                src="assets/profile.jpg"
+                alt="Portrait of Md Rahmat Ansari"
+                class="img-fluid portrait-img"
+                width="360"
+                height="400"
+                fetchpriority="high"
+              >
+              <figcaption class="portrait-caption d-flex justify-content-between align-items-center">
+                <span class="fw-medium">Shershah Engineering College</span>
+                <span class="text-muted">CSE 2024&ndash;2028</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Grounded Summary Strip -->
+        <div class="hero-strip mt-5 pt-4 border-top">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="strip-item">
+                <div class="strip-label">Education</div>
+                <div class="strip-value">B.Tech Computer Science &amp; Engineering</div>
+                <div class="strip-meta">Bihar Engineering University (2024&ndash;2028)</div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="strip-item strip-item-teal">
+                <div class="strip-label">Primary Stack</div>
+                <div class="strip-value">HTML, CSS, JavaScript, Bootstrap &amp; React</div>
+                <div class="strip-meta">Node.js, Firebase, SQLite &amp; REST APIs</div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="strip-item strip-item-amber">
+                <div class="strip-label">Recent Work</div>
+                <div class="strip-value">Web Apps, Student Platforms &amp; UAT</div>
+                <div class="strip-meta">8 deployed projects &amp; 5 industry/campus roles</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Education Section -->
+    <section id="about" class="section-alt border-top border-bottom">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-7">
+            <p class="section-kicker mb-1">Background</p>
+            <h2 class="section-title mb-3">About Me</h2>
+            <div class="about-copy text-secondary">
+              <p>
+                I&rsquo;m a Computer Science &amp; Engineering student from Bihar, India. I enjoy writing readable code, understanding how web and software systems operate, and building applications that solve everyday problems cleanly.
+              </p>
+              <p>
+                My workflow is simple: learn a concept thoroughly, build something functional with it, test it with real users, and refine it over time. Across the past two years, I&rsquo;ve built student academic portals, campus dining platforms, PDF productivity utilities, and live information sites.
+              </p>
+              <p class="mb-4">
+                Beyond coding, I&rsquo;ve worked in User Acceptance Testing (UAT) for student apps, speech dataset evaluation at Josh Talks, campus outreach at LaunchED Global, and early-stage product building through ZARQUIN&reg; and Mindsnaps.
+              </p>
+
+              <div class="pt-3 border-top">
+                <h3 class="h6 fw-semibold text-dark mb-2">Hobbies &amp; Interests</h3>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="badge bg-white text-secondary border fw-normal px-3 py-2">Farming</span>
+                  <span class="badge bg-white text-secondary border fw-normal px-3 py-2">Gardening</span>
+                  <span class="badge bg-white text-secondary border fw-normal px-3 py-2">Playing Cricket</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="card border card-accent-top shadow-xs">
+              <div class="card-body p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <h3 class="h5 fw-semibold mb-0">Education</h3>
+                  <span class="badge-period">2024 &ndash; 2028</span>
+                </div>
+
+                <div class="mb-3">
+                  <div class="fw-semibold text-dark">B.Tech in Computer Science &amp; Engineering</div>
+                  <div class="small text-secondary mt-1">Shershah Engineering College, Sasaram</div>
+                  <div class="small text-muted">Affiliated with Bihar Engineering University (BEU)</div>
+                </div>
+
+                <hr class="my-3">
+
+                <div class="small fw-semibold text-dark mb-2">Core Coursework</div>
+                <ul class="list-unstyled small text-secondary mb-3 row row-cols-1 row-cols-sm-2 g-1">
+                  <li class="col"><i class="bi bi-check2 text-primary me-1" aria-hidden="true"></i>Data Structures &amp; Algorithms</li>
+                  <li class="col"><i class="bi bi-check2 text-primary me-1" aria-hidden="true"></i>Operating Systems</li>
+                  <li class="col"><i class="bi bi-check2 text-primary me-1" aria-hidden="true"></i>Database Management (DBMS)</li>
+                  <li class="col"><i class="bi bi-check2 text-primary me-1" aria-hidden="true"></i>Object-Oriented Programming</li>
+                  <li class="col"><i class="bi bi-check2 text-primary me-1" aria-hidden="true"></i>Computer Architecture</li>
+                  <li class="col"><i class="bi bi-check2 text-primary me-1" aria-hidden="true"></i>Automata Theory</li>
+                </ul>
+
+                <div class="pt-2 border-top d-flex justify-content-between align-items-center">
+                  <span class="small text-muted">Full academic &amp; work CV</span>
+                  <a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="small fw-medium text-decoration-none">
+                    Open Resume <i class="bi bi-arrow-up-right ms-1" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-default">
+      <div class="container">
+        <div class="section-header mb-4">
+          <p class="section-kicker mb-1">Capabilities</p>
+          <h2 class="section-title mb-2">Technical Skills</h2>
+          <p class="text-secondary mb-0">Core languages, frameworks, tools, and engineering fundamentals.</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+          <div class="col">
+            <div class="card border skill-card h-100">
+              <div class="card-body p-4">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <span class="skill-icon-box icon-blue"><i class="bi bi-code-slash" aria-hidden="true"></i></span>
+                  <h3 class="h6 fw-semibold mb-0">Programming Languages</h3>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="skill-tag">Python</span>
+                  <span class="skill-tag">Java</span>
+                  <span class="skill-tag">C / C++</span>
+                  <span class="skill-tag">JavaScript</span>
+                  <span class="skill-tag">HTML5</span>
+                  <span class="skill-tag">CSS3</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card border skill-card h-100">
+              <div class="card-body p-4">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <span class="skill-icon-box icon-teal"><i class="bi bi-layout-text-window" aria-hidden="true"></i></span>
+                  <h3 class="h6 fw-semibold mb-0">Frontend &amp; UI</h3>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="skill-tag">Bootstrap 5</span>
+                  <span class="skill-tag">React</span>
+                  <span class="skill-tag">Tailwind CSS</span>
+                  <span class="skill-tag">Responsive Design</span>
+                  <span class="skill-tag">DOM Manipulation</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card border skill-card h-100">
+              <div class="card-body p-4">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <span class="skill-icon-box icon-emerald"><i class="bi bi-database" aria-hidden="true"></i></span>
+                  <h3 class="h6 fw-semibold mb-0">Backend &amp; Databases</h3>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="skill-tag">Node.js</span>
+                  <span class="skill-tag">Firebase</span>
+                  <span class="skill-tag">SQLite</span>
+                  <span class="skill-tag">REST APIs</span>
+                  <span class="skill-tag">JSON Modeling</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card border skill-card h-100">
+              <div class="card-body p-4">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <span class="skill-icon-box icon-indigo"><i class="bi bi-cloud-check" aria-hidden="true"></i></span>
+                  <h3 class="h6 fw-semibold mb-0">Tools &amp; Cloud Hosting</h3>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="skill-tag">Git &amp; GitHub</span>
+                  <span class="skill-tag">Netlify</span>
+                  <span class="skill-tag">Cloudflare Pages</span>
+                  <span class="skill-tag">Firebase Hosting</span>
+                  <span class="skill-tag">VS Code</span>
+                  <span class="skill-tag">Android Studio</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card border skill-card h-100">
+              <div class="card-body p-4">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <span class="skill-icon-box icon-amber"><i class="bi bi-cpu" aria-hidden="true"></i></span>
+                  <h3 class="h6 fw-semibold mb-0">CS Fundamentals</h3>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="skill-tag">Data Structures</span>
+                  <span class="skill-tag">Algorithms</span>
+                  <span class="skill-tag">Operating Systems</span>
+                  <span class="skill-tag">DBMS</span>
+                  <span class="skill-tag">OOP</span>
+                  <span class="skill-tag">Automata Theory</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card border skill-card h-100">
+              <div class="card-body p-4">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <span class="skill-icon-box icon-rose"><i class="bi bi-check2-square" aria-hidden="true"></i></span>
+                  <h3 class="h6 fw-semibold mb-0">Testing &amp; Product</h3>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="skill-tag">User Acceptance Testing</span>
+                  <span class="skill-tag">Regression QA</span>
+                  <span class="skill-tag">UI Prototyping</span>
+                  <span class="skill-tag">Product Planning</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-alt border-top border-bottom">
+      <div class="container">
+        <div class="d-flex flex-column flex-lg-row align-items-lg-end justify-content-between gap-3 mb-4">
+          <div>
+            <h2 class="section-title mb-1">Projects</h2>
+            <p class="text-secondary mb-0">
+              Websites, student platforms, and tools I&rsquo;ve built and deployed.
+              <span class="text-muted small ms-1" id="projectsCountLabel">(8)</span>
+            </p>
+          </div>
+
+          <div class="d-flex flex-wrap align-items-center gap-2 justify-content-between justify-content-lg-end">
+            <div class="d-flex flex-wrap gap-2" role="group" aria-label="Filter projects by category" id="projectFilters">
+              <button type="button" class="btn btn-sm btn-primary filter-btn" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="btn btn-sm btn-outline-secondary filter-btn" data-filter="web" aria-pressed="false">Web Apps</button>
+              <button type="button" class="btn btn-sm btn-outline-secondary filter-btn" data-filter="student" aria-pressed="false">Student &amp; EdTech</button>
+              <button type="button" class="btn btn-sm btn-outline-secondary filter-btn" data-filter="tools" aria-pressed="false">Tools &amp; Commerce</button>
+            </div>
+
+            <div class="d-flex align-items-center gap-1 ms-lg-2" role="group" aria-label="Slide projects">
+              <button type="button" class="btn btn-outline-secondary btn-sm slider-nav-btn" id="projectsPrevBtn" aria-label="Previous projects">
+                <i class="bi bi-chevron-left" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="btn btn-outline-secondary btn-sm slider-nav-btn" id="projectsNextBtn" aria-label="Next projects">
+                <i class="bi bi-chevron-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="projects-slider" id="projectsGrid" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Projects showcase slider">
+          <!-- MealCampus -->
+          <div class="project-item project-slide" data-category="student web">
+            <article class="card project-card project-showcase-card">
+              <div class="row g-0 align-items-stretch">
+                <div class="col-lg-5 order-2 order-lg-1 d-flex flex-column justify-content-between p-4 p-lg-5">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="cat-pill cat-emerald">Student Platform</span>
+                      <span class="small text-muted">Netlify</span>
+                    </div>
+                    <h3 class="h3 fw-bold mb-2">MealCampus</h3>
+                    <p class="text-secondary mb-3">
+                      Institutional hostel dining and mess platform for engineering and polytechnic colleges across Bihar with sample menus, thali nutrition breakdown, and partnership flows.
+                    </p>
+                    <div class="d-flex flex-wrap gap-1 mb-4">
+                      <span class="badge bg-light text-secondary border fw-normal">HTML5</span>
+                      <span class="badge bg-light text-secondary border fw-normal">CSS3</span>
+                      <span class="badge bg-light text-secondary border fw-normal">JavaScript</span>
+                      <span class="badge bg-light text-secondary border fw-normal">Responsive UI</span>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 border-top">
+                    <div class="d-flex gap-2">
+                      <a href="https://mealcampus.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm px-3" aria-label="Visit MealCampus live website">
+                        Live Demo <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i>
+                      </a>
+                      <a href="https://github.com/mdrahmatansari" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm px-3" aria-label="MealCampus source code on GitHub">
+                        GitHub
+                      </a>
+                    </div>
+                    <button type="button" class="btn btn-link btn-sm text-decoration-none p-0 project-details-btn" data-project-id="mealcampus">
+                      View Details
+                    </button>
+                  </div>
+                </div>
+                <div class="col-lg-7 order-1 order-lg-2 project-visual-col p-3 p-lg-4 d-flex align-items-center">
+                  <div class="project-visual-frame w-100">
+                    <img src="assets/projects/mealcampus.jpg" class="project-showcase-img" alt="Screenshot of MealCampus website" width="1024" height="478" loading="lazy">
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- SarkariResultWala -->
+          <div class="project-item project-slide" data-category="web student">
+            <article class="card project-card project-showcase-card">
+              <div class="row g-0 align-items-stretch">
+                <div class="col-lg-5 order-2 order-lg-1 d-flex flex-column justify-content-between p-4 p-lg-5">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="cat-pill cat-rose">Web Portal</span>
+                      <span class="small text-muted">Render</span>
+                    </div>
+                    <h3 class="h3 fw-bold mb-2">SarkariResultWala</h3>
+                    <p class="text-secondary mb-3">
+                      Centralized portal for government job updates, exam results, admit cards, answer keys, and syllabus information with instant search and category columns.
+                    </p>
+                    <div class="d-flex flex-wrap gap-1 mb-4">
+                      <span class="badge bg-light text-secondary border fw-normal">React</span>
+                      <span class="badge bg-light text-secondary border fw-normal">JavaScript</span>
+                      <span class="badge bg-light text-secondary border fw-normal">Web APIs</span>
+                      <span class="badge bg-light text-secondary border fw-normal">Render</span>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 border-top">
+                    <div class="d-flex gap-2">
+                      <a href="https://sarkariresultwala.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm px-3" aria-label="Visit SarkariResultWala live website">
+                        Live Demo <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i>
+                      </a>
+                      <a href="https://github.com/mdrahmatansari" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm px-3" aria-label="SarkariResultWala source code on GitHub">
+                        GitHub
+                      </a>
+                    </div>
+                    <button type="button" class="btn btn-link btn-sm text-decoration-none p-0 project-details-btn" data-project-id="sarkariresultwala">
+                      View Details
+                    </button>
+                  </div>
+                </div>
+                <div class="col-lg-7 order-1 order-lg-2 project-visual-col p-3 p-lg-4 d-flex align-items-center">
+                  <div class="project-visual-frame w-100">
+                    <img src="assets/projects/sarkariresultwala.jpg" class="project-showcase-img" alt="Screenshot of SarkariResultWala portal" width="1024" height="482" loading="lazy">
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- CricPro -->
+          <div class="project-item project-slide" data-category="web">
+            <article class="card project-card project-showcase-card">
+              <div class="row g-0 align-items-stretch">
+                <div class="col-lg-5 order-2 order-lg-1 d-flex flex-column justify-content-between p-4 p-lg-5">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="cat-pill cat-amber">Web App</span>
+                      <span class="small text-muted">cricpro.online</span>
+                    </div>
+                    <h3 class="h3 fw-bold mb-2">CricPro</h3>
+                    <p class="text-secondary mb-3">
+                      Live sports matches and schedules website covering Cricket, Football, and Racing with category filters, instant team search, and 24/7 live channel views.
+                    </p>
+                    <div class="d-flex flex-wrap gap-1 mb-4">
+                      <span class="badge bg-light text-secondary border fw-normal">React</span>
+                      <span class="badge bg-light text-secondary border fw-normal">JavaScript</span>
+                      <span class="badge bg-light text-secondary border fw-normal">Web APIs</span>
+                      <span class="badge bg-light text-secondary border fw-normal">Responsive UI</span>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 border-top">
+                    <div class="d-flex gap-2">
+                      <a href="https://cricpro.online/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm px-3" aria-label="Visit CricPro live website">
+                        Live Demo <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i>
+                      </a>
+                      <a href="https://github.com/mdrahmatansari" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm px-3" aria-label="CricPro source code on GitHub">
+                        GitHub
+                      </a>
+                    </div>
+                    <button type="button" class="btn btn-link btn-sm text-decoration-none p-0 project-details-btn" data-project-id="cricpro">
+                      View Details
+                    </button>
+                  </div>
+                </div>
+                <div class="col-lg-7 order-1 order-lg-2 project-visual-col p-3 p-lg-4 d-flex align-items-center">
+                  <div class="project-visual-frame w-100">
+                    <img src="assets/projects/cricpro.jpg" class="project-showcase-img" alt="Screenshot of CricPro live sports application" width="1024" height="482" loading="lazy">
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- MomPDF -->
+          <div class="project-item project-slide" data-category="tools web">
+            <article class="card project-card project-showcase-card">
+              <div class="row g-0 align-items-stretch">
+                <div class="col-lg-5 order-2 order-lg-1 d-flex flex-column justify-content-between p-4 p-lg-5">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="cat-pill cat-indigo">Utility Suite</span>
+                      <span class="small text-muted">Cloudflare Workers</span>
+                    </div>
+                    <h3 class="h3 fw-bold mb-2">MomPDF</h3>
+                    <p class="text-secondary mb-3">
+                      All-in-one browser PDF toolkit for splitting, merging, compressing, OCR scanning, password security, multi-format conversion, and AI document summaries.
+                    </p>
+                    <div class="d-flex flex-wrap gap-1 mb-4">
+                      <span class="badge bg-light text-secondary border fw-normal">React</span>
+                      <span class="badge bg-light text-secondary border fw-normal">Node.js</span>
+                      <span class="badge bg-light text-secondary border fw-normal">Cloudflare Workers</span>
+                      <span class="badge bg-light text-secondary border fw-normal">REST APIs</span>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 border-top">
+                    <div class="d-flex gap-2">
+                      <a href="https://mompdf.rahmatansari4171.workers.dev/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm px-3" aria-label="Visit MomPDF live website">
+                        Live Demo <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i>
+                      </a>
+                      <a href="https://github.com/mdrahmatansari/MomPDF" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm px-3" aria-label="MomPDF source code on GitHub">
+                        GitHub
+                      </a>
+                    </div>
+                    <button type="button" class="btn btn-link btn-sm text-decoration-none p-0 project-details-btn" data-project-id="mompdf">
+                      View Details
+                    </button>
+                  </div>
+                </div>
+                <div class="col-lg-7 order-1 order-lg-2 project-visual-col p-3 p-lg-4 d-flex align-items-center">
+                  <div class="project-visual-frame w-100">
+                    <img src="assets/projects/mompdf.png" class="project-showcase-img" alt="Screenshot of MomPDF tools interface" width="1024" height="482" loading="lazy">
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- NetSpeedPro -->
+          <div class="project-item project-slide" data-category="tools web">
+            <article class="card project-card project-showcase-card">
+              <div class="row g-0 align-items-stretch">
+                <div class="col-lg-5 order-2 order-lg-1 d-flex flex-column justify-content-between p-4 p-lg-5">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="cat-pill cat-teal">Web Tool</span>
+                      <span class="small text-muted">Cloudflare Workers</span>
+                    </div>
+                    <h3 class="h3 fw-bold mb-2">NetSpeedPro</h3>
+                    <p class="text-secondary mb-3">
+                      Lightweight internet speed test web application measuring real-time download, upload, ping latency, and jitter through an interactive speedometer gauge.
+                    </p>
+                    <div class="d-flex flex-wrap gap-1 mb-4">
+                      <span class="badge bg-light text-secondary border fw-normal">JavaScript</span>
+                      <span class="badge bg-light text-secondary border fw-normal">Web APIs</span>
+                      <span class="badge bg-light text-secondary border fw-normal">Cloudflare</span>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 border-top">
+                    <div class="d-flex gap-2">
+                      <a href="https://netspeedpro.rahmatansari4171.workers.dev/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm px-3" aria-label="Visit NetSpeedPro live website">
+                        Live Demo <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i>
+                      </a>
+                      <a href="https://github.com/mdrahmatansari/NetSpeedPro" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm px-3" aria-label="NetSpeedPro source code on GitHub">
+                        GitHub
+                      </a>
+                    </div>
+                    <button type="button" class="btn btn-link btn-sm text-decoration-none p-0 project-details-btn" data-project-id="netspeedpro">
+                      View Details
+                    </button>
+                  </div>
+                </div>
+                <div class="col-lg-7 order-1 order-lg-2 project-visual-col p-3 p-lg-4 d-flex align-items-center">
+                  <div class="project-visual-frame w-100">
+                    <img src="assets/projects/netspeedpro.png" class="project-showcase-img" alt="Screenshot of NetSpeedPro internet speed test" width="1024" height="482" loading="lazy">
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Apna BEU -->
+          <div class="project-item project-slide" data-category="student">
+            <article class="card project-card project-showcase-card">
+              <div class="row g-0 align-items-stretch">
+                <div class="col-lg-5 order-2 order-lg-1 d-flex flex-column justify-content-between p-4 p-lg-5">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="cat-pill cat-amber">Student App</span>
+                      <span class="small text-muted">10K+ Downloads</span>
+                    </div>
+                    <h3 class="h3 fw-bold mb-2">Apna BEU</h3>
+                    <p class="text-secondary mb-3">
+                      Academic resource app for Bihar Engineering University students featuring semester syllabus, PYQs, SGPA calculator, attendance tracker, and university notices.
+                    </p>
+                    <div class="d-flex flex-wrap gap-1 mb-4">
+                      <span class="badge bg-light text-secondary border fw-normal">Android</span>
+                      <span class="badge bg-light text-secondary border fw-normal">Firebase</span>
+                      <span class="badge bg-light text-secondary border fw-normal">JavaScript</span>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 border-top">
+                    <div class="d-flex gap-2">
+                      <a href="https://play.google.com/store/apps/details?id=app.biru.apnabeu" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm px-3" aria-label="View Apna BEU live on Google Play">
+                        Live Site <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i>
+                      </a>
+                      <a href="https://github.com/mdrahmatansari/Apna-BEU" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm px-3" aria-label="Apna BEU source code on GitHub">
+                        GitHub
+                      </a>
+                    </div>
+                    <button type="button" class="btn btn-link btn-sm text-decoration-none p-0 project-details-btn" data-project-id="apna-beu">
+                      View Details
+                    </button>
+                  </div>
+                </div>
+                <div class="col-lg-7 order-1 order-lg-2 project-visual-col p-3 p-lg-4 d-flex align-items-center">
+                  <div class="project-visual-frame project-visual-frame-contain w-100">
+                    <img src="assets/projects/apnabeu.png" class="project-showcase-img project-showcase-img-contain" alt="Apna BEU student app logo and preview" width="600" height="600" loading="lazy">
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- ZARQUIN Lifestyle -->
+          <div class="project-item project-slide" data-category="tools web">
+            <article class="card project-card project-showcase-card">
+              <div class="row g-0 align-items-stretch">
+                <div class="col-lg-5 order-2 order-lg-1 d-flex flex-column justify-content-between p-4 p-lg-5">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="cat-pill cat-violet">E-Commerce</span>
+                      <span class="small text-muted">Cloudflare Pages</span>
+                    </div>
+                    <h3 class="h3 fw-bold mb-2">ZARQUIN Lifestyle</h3>
+                    <p class="text-secondary mb-3">
+                      College lifestyle apparel storefront with curated product collections, category filtering, shopping bag flow, and catalog management views.
+                    </p>
+                    <div class="d-flex flex-wrap gap-1 mb-4">
+                      <span class="badge bg-light text-secondary border fw-normal">HTML5</span>
+                      <span class="badge bg-light text-secondary border fw-normal">CSS3</span>
+                      <span class="badge bg-light text-secondary border fw-normal">JavaScript</span>
+                      <span class="badge bg-light text-secondary border fw-normal">Cloudflare Pages</span>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 border-top">
+                    <div class="d-flex gap-2">
+                      <a href="https://zarquin.pages.dev/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm px-3" aria-label="Visit ZARQUIN live website">
+                        Live Demo <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i>
+                      </a>
+                      <a href="https://github.com/mdrahmatansari/Zarquin-Lifestyle" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm px-3" aria-label="ZARQUIN source code on GitHub">
+                        GitHub
+                      </a>
+                    </div>
+                    <button type="button" class="btn btn-link btn-sm text-decoration-none p-0 project-details-btn" data-project-id="zarquin-lifestyle">
+                      View Details
+                    </button>
+                  </div>
+                </div>
+                <div class="col-lg-7 order-1 order-lg-2 project-visual-col p-3 p-lg-4 d-flex align-items-center">
+                  <div class="project-visual-frame w-100">
+                    <img src="assets/projects/zarquin.png" class="project-showcase-img" alt="Screenshot of ZARQUIN Lifestyle store" width="1024" height="482" loading="lazy">
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Learn Ajmat -->
+          <div class="project-item project-slide" data-category="student web">
+            <article class="card project-card project-showcase-card">
+              <div class="row g-0 align-items-stretch">
+                <div class="col-lg-5 order-2 order-lg-1 d-flex flex-column justify-content-between p-4 p-lg-5">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="cat-pill cat-blue">Education</span>
+                      <span class="small text-muted">Netlify</span>
+                    </div>
+                    <h3 class="h3 fw-bold mb-2">Learn Ajmat</h3>
+                    <p class="text-secondary mb-3">
+                      Foreign-language learning portal covering German, French, Spanish, Japanese JLPT, and IELTS study tracks with structured lesson views.
+                    </p>
+                    <div class="d-flex flex-wrap gap-1 mb-4">
+                      <span class="badge bg-light text-secondary border fw-normal">HTML5</span>
+                      <span class="badge bg-light text-secondary border fw-normal">CSS3</span>
+                      <span class="badge bg-light text-secondary border fw-normal">JavaScript</span>
+                      <span class="badge bg-light text-secondary border fw-normal">Netlify</span>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 border-top">
+                    <div class="d-flex gap-2">
+                      <a href="https://learnajmat.netlify.app/learn-ajmat/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm px-3" aria-label="Visit Learn Ajmat live website">
+                        Live Demo <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i>
+                      </a>
+                      <a href="https://github.com/mdrahmatansari/Learn-Ajmat" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm px-3" aria-label="Learn Ajmat source code on GitHub">
+                        GitHub
+                      </a>
+                    </div>
+                    <button type="button" class="btn btn-link btn-sm text-decoration-none p-0 project-details-btn" data-project-id="learn-ajmat">
+                      View Details
+                    </button>
+                  </div>
+                </div>
+                <div class="col-lg-7 order-1 order-lg-2 project-visual-col p-3 p-lg-4 d-flex align-items-center">
+                  <div class="project-visual-frame w-100">
+                    <img src="assets/projects/learnajmat.png" class="project-showcase-img" alt="Screenshot of Learn Ajmat language platform" width="1024" height="482" loading="lazy">
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Slider Pill Dots & Counter -->
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-3 mt-3 pt-1">
+          <span class="small text-muted fw-medium" id="projectSlideCounter">01 / 08</span>
+          <div class="d-flex align-items-center justify-content-center gap-2" id="projectDots" role="tablist" aria-label="Select project slide"></div>
+          <span class="small text-muted d-none d-sm-inline">Use arrows or swipe</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section-default">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <div class="experience-sidebar">
+              <p class="section-kicker mb-1">Career Timeline</p>
+              <h2 class="section-title mb-2">Experience</h2>
+              <p class="text-secondary mb-3">
+                Roles across speech dataset evaluation, software user acceptance testing (UAT), student outreach, and independent ventures.
+              </p>
+              <a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm">
+                <i class="bi bi-file-earmark-pdf me-1" aria-hidden="true"></i>Download Full CV
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="timeline-list">
+              <article class="timeline-item">
+                <span class="timeline-dot timeline-dot-active" aria-hidden="true"></span>
+                <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
+                  <h3 class="h5 fw-semibold mb-0">Speaker Gender Check of Child Speech</h3>
+                  <span class="badge-period badge-period-active">May 2026 &ndash; Present</span>
+                </div>
+                <p class="small text-primary fw-medium mb-2">Josh Talks &middot; Full-time &middot; Hybrid (Bihar, India)</p>
+                <ul class="small text-secondary mb-0 ps-3">
+                  <li>Contributing to the Speaker Gender Check of Child Speech initiative.</li>
+                  <li>Evaluating child speech audio recordings and verifying dataset annotation consistency.</li>
+                </ul>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
+                  <h3 class="h5 fw-semibold mb-0">Brand Ambassador</h3>
+                  <span class="badge-period">Feb 2026 &ndash; May 2026</span>
+                </div>
+                <p class="small text-primary fw-medium mb-2">LaunchED Global &middot; Full-time &middot; Sasaram, Bihar</p>
+                <ul class="small text-secondary mb-0 ps-3">
+                  <li>Supported brand awareness, campus outreach, and student engagement across engineering colleges.</li>
+                  <li>Assisted with promotional activities and peer technology workshops.</li>
+                </ul>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
+                  <h3 class="h5 fw-semibold mb-0">Founder</h3>
+                  <span class="badge-period">Jan 2026 &ndash; Mar 2026</span>
+                </div>
+                <p class="small text-primary fw-medium mb-2">
+                  ZARQUIN&reg; &ndash; Fearless &amp; Premium &middot; Self-employed
+                </p>
+                <ul class="small text-secondary mb-0 ps-3">
+                  <li>Created the brand concept, product direction, and storefront website (<a href="https://zarquin.pages.dev/" target="_blank" rel="noopener noreferrer">zarquin.pages.dev</a>).</li>
+                  <li>Designed catalog filters, shopping bag UI, and visual branding for collegiate apparel.</li>
+                </ul>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
+                  <h3 class="h5 fw-semibold mb-0">User Acceptance Testing (UAT) Analyst</h3>
+                  <span class="badge-period">Sep 2025 &ndash; Mar 2026</span>
+                </div>
+                <p class="small text-primary fw-medium mb-2">Apna BEU &middot; Full-time &middot; Hybrid (Bihar, India)</p>
+                <ul class="small text-secondary mb-0 ps-3">
+                  <li>Executed systematic user acceptance testing across syllabus, PYQs, and SGPA calculator modules.</li>
+                  <li>Identified functional bugs and UI edge cases to improve mobile navigation for 10K+ student users.</li>
+                </ul>
+              </article>
+
+              <article class="timeline-item pb-0 border-0">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
+                  <h3 class="h5 fw-semibold mb-0">Co-Founder</h3>
+                  <span class="badge-period">Aug 2025 &ndash; Mar 2026</span>
+                </div>
+                <p class="small text-primary fw-medium mb-2">Mindsnaps &middot; Self-employed &middot; Bihar, India</p>
+                <ul class="small text-secondary mb-0 ps-3">
+                  <li>Co-founded Mindsnaps and worked on product planning and student-focused app initiatives.</li>
+                  <li>Validated feature prototypes based on student feedback.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-alt border-top">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5">
+            <h2 class="section-title mb-2">Get in Touch</h2>
+            <p class="text-secondary mb-4">
+              Feel free to reach out for internships, web development work, or project collaborations.
+            </p>
+
+            <ul class="list-unstyled contact-info-list mb-4">
+              <li class="d-flex align-items-start gap-3 mb-3">
+                <span class="contact-icon-wrap icon-blue"><i class="bi bi-envelope" aria-hidden="true"></i></span>
+                <div class="flex-grow-1">
+                  <div class="small text-muted">Email</div>
+                  <div class="d-flex flex-wrap align-items-center gap-2">
+                    <a href="mailto:rahmatansari4171@gmail.com" class="fw-medium text-dark text-decoration-none text-break">
+                      rahmatansari4171@gmail.com
+                    </a>
+                    <button
+                      type="button"
+                      class="btn btn-outline-secondary btn-sm py-0 px-2"
+                      id="copyEmailBtn"
+                      aria-label="Copy email address"
+                    >
+                      Copy
+                    </button>
+                  </div>
+                  <div id="copyStatus" class="small text-success mt-1" role="status" aria-live="polite"></div>
+                </div>
+              </li>
+
+              <li class="d-flex align-items-start gap-3 mb-3">
+                <span class="contact-icon-wrap icon-emerald"><i class="bi bi-telephone" aria-hidden="true"></i></span>
+                <div>
+                  <div class="small text-muted">Phone</div>
+                  <a href="tel:+919877807391" class="fw-medium text-dark text-decoration-none">+91 98778 07391</a>
+                </div>
+              </li>
+
+              <li class="d-flex align-items-start gap-3">
+                <span class="contact-icon-wrap icon-amber"><i class="bi bi-geo-alt" aria-hidden="true"></i></span>
+                <div>
+                  <div class="small text-muted">Location</div>
+                  <span class="fw-medium text-dark">Sasaram, Bihar, India</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="pt-3 border-top">
+              <div class="small text-muted mb-2">Find me online</div>
+              <div class="d-flex flex-wrap gap-2">
+                <a href="https://github.com/mdrahmatansari" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm social-btn-github" aria-label="GitHub profile">
+                  <i class="bi bi-github me-1" aria-hidden="true"></i>GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/mdrahmat/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm social-btn-linkedin" aria-label="LinkedIn profile">
+                  <i class="bi bi-linkedin me-1" aria-hidden="true"></i>LinkedIn
+                </a>
+                <a href="https://x.com/Iamrahmat_7" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm social-btn-x" aria-label="X profile">
+                  <i class="bi bi-twitter-x me-1" aria-hidden="true"></i>X
+                </a>
+                <a href="https://www.instagram.com/iamrahmat_7/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm social-btn-instagram" aria-label="Instagram profile">
+                  <i class="bi bi-instagram me-1" aria-hidden="true"></i>Instagram
+                </a>
+                <a href="https://www.facebook.com/mdrahmat.ansari.520562" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm social-btn-facebook" aria-label="Facebook profile">
+                  <i class="bi bi-facebook me-1" aria-hidden="true"></i>Facebook
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="card border card-accent-top shadow-xs">
+              <div class="card-body p-4">
+                <h3 class="h5 fw-semibold mb-3">Send a Message</h3>
+                <form
+                  id="contactForm"
+                  novalidate
+                  aria-label="Contact form"
+                >
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label for="contactName" class="form-label small fw-medium">
+                        Name <span class="text-danger" aria-hidden="true">*</span>
+                      </label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="contactName"
+                        name="name"
+                        autocomplete="name"
+                        required
+                        aria-describedby="nameError"
+                      >
+                      <div id="nameError" class="invalid-feedback">Please enter your name.</div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="contactEmail" class="form-label small fw-medium">
+                        Email <span class="text-danger" aria-hidden="true">*</span>
+                      </label>
+                      <input
+                        type="email"
+                        class="form-control"
+                        id="contactEmail"
+                        name="email"
+                        autocomplete="email"
+                        inputmode="email"
+                        autocorrect="off"
+                        autocapitalize="none"
+                        spellcheck="false"
+                        required
+                        aria-describedby="emailError"
+                      >
+                      <div id="emailError" class="invalid-feedback">Please enter a valid email address.</div>
+                    </div>
+
+                    <div class="col-12">
+                      <label for="contactSubject" class="form-label small fw-medium">
+                        Subject
+                      </label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="contactSubject"
+                        name="subject"
+                        placeholder="Project inquiry, internship, or collaboration"
+                      >
+                    </div>
+
+                    <div class="col-12">
+                      <label for="contactMessage" class="form-label small fw-medium">
+                        Message <span class="text-danger" aria-hidden="true">*</span>
+                      </label>
+                      <textarea
+                        class="form-control"
+                        id="contactMessage"
+                        name="message"
+                        rows="4"
+                        required
+                        aria-describedby="messageError"
+                      ></textarea>
+                      <div id="messageError" class="invalid-feedback">Please write a message before sending.</div>
+                    </div>
+
+                    <div class="col-12 pt-1">
+                      <button type="submit" id="contactSubmitBtn" class="btn btn-primary px-4 py-2">
+                        Send Message
+                      </button>
+                    </div>
+                  </div>
+                </form>
+
+                <div id="formFeedback" class="alert alert-success mt-3 mb-0 d-none" role="status" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Grounded Footer -->
+  <footer class="site-footer py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 small">
+      <div class="footer-copy">&copy; <span id="currentYear">2026</span> Md Rahmat Ansari &middot; Bihar, India</div>
+      <nav aria-label="Footer" class="d-flex flex-wrap justify-content-center gap-3">
+        <a href="#about" class="footer-link">About</a>
+        <a href="#skills" class="footer-link">Skills</a>
+        <a href="#projects" class="footer-link">Projects</a>
+        <a href="#experience" class="footer-link">Experience</a>
+        <a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="footer-link">Resume</a>
+        <a href="#home" class="footer-link footer-top-link">Back to top &uarr;</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal (Bootstrap 5) -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <span class="small text-primary fw-medium d-block" id="modalProjectCategory"></span>
+            <h1 class="modal-title fs-5 fw-semibold" id="projectModalLabel">Project Title</h1>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3 rounded overflow-hidden border bg-light text-center">
+            <img id="modalProjectImage" src="assets/projects/mealcampus.jpg" alt="" class="img-fluid modal-project-img">
+          </div>
+          <p class="text-secondary mb-3" id="modalProjectDescription"></p>
+          <h2 class="h6 fw-semibold mb-2">Key Features</h2>
+          <ul class="small text-secondary mb-3" id="modalProjectFeatures"></ul>
+          <h2 class="h6 fw-semibold mb-2">Technologies</h2>
+          <div class="d-flex flex-wrap gap-1" id="modalProjectTech"></div>
+        </div>
+        <div class="modal-footer justify-content-between">
+          <div class="d-flex gap-2">
+            <a id="modalProjectGithub" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm">
+              <i class="bi bi-github me-1" aria-hidden="true"></i>Source Code
+            </a>
+            <a id="modalProjectLive" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              Visit Website <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i>
+            </a>
+          </div>
+          <button type="button" class="btn btn-light btn-sm border" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
 </html>
