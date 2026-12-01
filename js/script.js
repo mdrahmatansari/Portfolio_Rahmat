@@ -62,7 +62,7 @@ const PROJECTS_DATA = {
       'Password protection, unlocking, watermarks, and AI summarization',
     ],
     technologies: ['React', 'JavaScript', 'Node.js', 'Cloudflare Workers', 'REST APIs'],
-    githubUrl: 'https://github.com/mdrahmatansari/MomPDF',
+    githubUrl: 'https://github.com/mdrahmatansari',
     liveUrl: 'https://mompdf.rahmatansari4171.workers.dev/',
   },
   netspeedpro: {
@@ -94,7 +94,7 @@ const PROJECTS_DATA = {
       'Official university result links, notice board, and GATE prep guide',
     ],
     technologies: ['Android', 'JavaScript', 'Firebase', 'Academic APIs'],
-    githubUrl: 'https://github.com/mdrahmatansari/Apna-BEU',
+    githubUrl: 'https://github.com/mdrahmatansari',
     liveUrl: 'https://play.google.com/store/apps/details?id=app.biru.apnabeu',
   },
   'zarquin-lifestyle': {
@@ -110,7 +110,7 @@ const PROJECTS_DATA = {
       'Admin catalog management concept',
     ],
     technologies: ['HTML5', 'CSS3', 'JavaScript', 'Cloudflare Pages'],
-    githubUrl: 'https://github.com/mdrahmatansari/Zarquin-Lifestyle',
+    githubUrl: 'https://github.com/mdrahmatansari',
     liveUrl: 'https://zarquin.pages.dev/',
   },
   'learn-ajmat': {
@@ -126,7 +126,7 @@ const PROJECTS_DATA = {
       'Responsive multi-page interface deployed on Netlify',
     ],
     technologies: ['HTML5', 'CSS3', 'JavaScript', 'Netlify'],
-    githubUrl: 'https://github.com/mdrahmatansari/Learn-Ajmat',
+    githubUrl: 'https://github.com/mdrahmatansari',
     liveUrl: 'https://learnajmat.netlify.app/learn-ajmat/index.html',
   },
 };
